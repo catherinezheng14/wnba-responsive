@@ -11,7 +11,7 @@ Web Page about the WNBA
 
 - Introduction to the WNBA
 - History of the WNBA
-- Current Season + Next Season the WNBA
+- Current Season + Next Season of the WNBA
 
 *Featuring:*
 
