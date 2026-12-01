@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+:root {
+  --accent-color: #FA4D00;
+}
+
+body {
+	font-family: 'League Spartan', Arial, sans-serif;
+}
+
+h1 {
+	display: flex;
+	font-size: 3.5em;
+	padding-top: 68px;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+ul {
+	list-style: none;
+	gap: 3em;
+	font-size: 1.2em;
+	padding-left: 20px;
+	padding-top: 5px;
+	width: 100%;
+	line-height: 30px;
+}
+
+nav {
+	padding-right: 20px;
+	visibility: collapse;
+}
+
+nav.expand {
+	visibility: visible;
+}
+
+header.expand {
+	height: 17.25em;
+}
+
+svg {
+	position: fixed;
+	z-index: 1;
+	display: flex;
+	margin-left: 10px;
+	margin-top: 5px;
+	align-items: center;
+}
+
+svg.menu {
+	stroke: white;
+	width: 3.5em;
+	height: 3.5em;
+	position: absolute;
+	top: 0.1em;
+	right: 2em;
+}
+
+svg.menu:hover {
+	cursor: pointer;
+	stroke: var(--accent-color);
+}
+
+svg.menu:active {
+	opacity: 0.5;
+}
+
+header {
+  background-color: #050707;
+	height: 180px;
+	position: fixed;
+	width: 100%;
+	gap: 100px;
+}
+
+h1 a:link, h1 a:visited {
+	text-decoration: none;
+	color: white;
+}
+
+h1 a:hover {
+	color: var(--accent-color);
+}
+
+a:link, a:visited {
+	text-decoration-color: var(--accent-color);
+	color: white;
+}
+
+a:hover {
+	text-decoration: none;
+	color: var(--accent-color);
+}
+
+a.team-websites:link, a.team-websites:visited {
+	color: black;
+}
+
+a.team-websites:hover {
+	color: var(--accent-color);
+}
+
+h2 {
+	margin: 0px;
+	grid-area: a;
+	font-size: 2em;
+	display: flex;
+	justify-content: center;
+}
+
+p {
+	margin: 20px;
+	line-height: 1.5em;
+	text-align: center;
+}
+
+img {
+	width: 100%;
+	height: auto;
+}
+
+#team-generator {
+	padding-top: 1.25em;
+}
+
+#team-logo {
+	width: auto;
+	height: 200px;
+	transform-origin: start;
+	padding-bottom: 1.75em;
+}
+
+#team {
+	font-size: 1.5em;
+}
+
+.b {
+	grid-area: b;
+}
+
+.c {
+	grid-area: c;
+}
+
+.d {
+	grid-area: d;
+}
+
+.e {
+	grid-area: e;
+}
+
+.f {
+	grid-area: f;
+}
+
+.g {
+	grid-area: g;
+}
+
+.h {
+	grid-area: h;
+}
+
+.i {
+	grid-area: i;
+}
+
+.j {
+	grid-area: j;
+}
+
+.k {
+	grid-area: k;
+}
+
+.l {
+	grid-area: l;
+}
+
+footer {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	padding-top: 20px;
+}
+
+
+main {
+	padding-top: 9em;
+	
+}
+
+article {
+	margin: 20px;
+	padding-top: 4em;
+	display: grid;
+	place-items: center;
+	grid-template-columns: 1fr;
+	grid-template-areas:
+	'a a a'
+	'. b .'
+	'. c .'
+	'. g .'
+	'. f .'
+	'. e .'
+	'. d .'
+	'h h h'
+	'. i .'
+	'. j .'
+	'. l .'
+	'. k .';
+}
+
+figcaption {
+	font-size: 0.9em;
+	display: flex;
+	justify-content: center;
+	padding-top: 5px;
+	font-style: italic;
+	line-height: 1.3em;
+	text-align: center;
+}
+
+#wnbalogo {
+	width: 5em;
+	height: auto;
+	padding-bottom: 20px;
+}		
+
+@media (min-width: 32.21em) {
+	header {
+		height: 130px;
+	}
+	
+	article {
+		padding-top: 30px;
+	}
+}
+
+@media (min-width: 55em) {
+	header {
+		height: 120px;
+	}
+	
+	h1 {
+		justify-content: center;
+		padding-top: 22px;
+		padding-left: 0;
+	}
+	
+	h2 {
+		margin: 20px;
+	}
+	
+	main {
+		padding-top: 4em;
+	}
+	
+	ul {
+		display: flex;
+		justify-content: center;
+		padding-left: 0;
+		line-height: 0;
+		padding-top: 20.5px;
+	}
+	
+	svg {
+		margin: 10px;
+	}
+	
+	nav {
+	visibility: visible;
+}
+
+header.expand {
+	height: 2.5em;
+}
+
+svg.menu {
+	display: none;
+}
+
+	
+article {
+	margin: 20px;
+	padding-top: 4em;
+	display: grid;
+	place-items: center;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-areas:
+	'a a a'
+	'b d g'
+	'c e f'
+	'h h h'
+	'i j k'
+	'. l .';
+}
+}
+
+@media only screen and (prefers-color-scheme: dark) {
+	body {
+		background-color: #111111;
+		color: white;
+	}
+	
+	header {
+		background-color: #3e3e41;
+		color: black;
+	}
+	
+	h1 a:link, h1 a:visited, a:link, a:visited {
+		color: white;
+	}
+	
+	a:link, a:visited {
+		text-decoration-color: var(--accent-color);
+	}
+	
+	h1 a:hover, a:hover {
+		color: black;
+	}
+}
+
+button {
+	background-color: var(--accent-color);
+	width: 180px;
+	height: 40px;
+	cursor: pointer;
+	color: white;
+	font-size: 1.7em;
+	font-family: 'League Spartan', Arial, sans-serif;
+	left: 50px;
+}
